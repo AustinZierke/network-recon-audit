@@ -1,0 +1,13 @@
+# Dependencies for network_recon_audit.py
+# Install: pip install -r requirements-network-recon.txt
+#
+# System requirement: nmap must be installed and on PATH
+#   macOS:  brew install nmap
+#   Linux:  apt install nmap  /  yum install nmap
+
+python-nmap>=0.7.1
+requests>=2.28.0
+paramiko>=3.0.0
+
+# Optional — alternative discovery (often requires root/CAP_NET_RAW):
+# scapy>=2.5.0
